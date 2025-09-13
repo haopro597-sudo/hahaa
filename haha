@@ -1,0 +1,283 @@
+-- Gui to Lua
+-- Version: 3.2
+
+-- Instances:
+
+local ScreenGui = Instance.new("ScreenGui")
+local Framemain = Instance.new("Frame")
+local haohub = Instance.new("TextLabel")
+local TextButton = Instance.new("TextButton")
+local close = Instance.new("TextButton")
+local checkcframe = Instance.new("TextButton")
+local freeboros = Instance.new("TextButton")
+local legitask = Instance.new("Frame")
+local yea = Instance.new("TextButton")
+local TextLabel = Instance.new("TextLabel")
+local nah = Instance.new("TextButton")
+local ImageLabel = Instance.new("ImageLabel")
+local TextLabel_2 = Instance.new("TextLabel")
+local Frame = Instance.new("Frame")
+local open = Instance.new("TextButton")
+local trala = Instance.new("Sound")
+trala.Name = "tralalero-tralala"
+trala.SoundId = "rbxassetid://105044304109159"
+trala.PlaybackSpeed = 0.4
+
+--Properties:
+
+ScreenGui.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+ScreenGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+
+Framemain.Name = "Framemain"
+Framemain.Parent = ScreenGui
+Framemain.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Framemain.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Framemain.BorderSizePixel = 0
+Framemain.Position = UDim2.new(0.347586215, 0, 0.281064987, 0)
+Framemain.Size = UDim2.new(0, 492, 0, 424)
+Framemain.Visible = false
+
+haohub.Name = "haohub"
+haohub.Parent = Framemain
+haohub.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
+haohub.BorderColor3 = Color3.fromRGB(0, 0, 0)
+haohub.BorderSizePixel = 0
+haohub.Position = UDim2.new(0.278943062, 0, 0.0612264685, 0)
+haohub.Size = UDim2.new(0, 200, 0, 50)
+haohub.Font = Enum.Font.SourceSans
+haohub.Text = "Hao's Hub"
+haohub.TextColor3 = Color3.fromRGB(0, 0, 0)
+haohub.TextSize = 46.000
+
+TextButton.Parent = Framemain
+TextButton.BackgroundColor3 = Color3.fromRGB(255, 47, 193)
+TextButton.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextButton.BorderSizePixel = 0
+TextButton.Position = UDim2.new(0.510162592, 0, 0.238207549, 0)
+TextButton.Size = UDim2.new(0, 200, 0, 50)
+TextButton.Font = Enum.Font.SourceSans
+TextButton.Text = "Diddy House"
+TextButton.TextColor3 = Color3.fromRGB(0, 0, 0)
+TextButton.TextSize = 36.000
+
+close.Name = "close"
+close.Parent = Framemain
+close.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
+close.BorderColor3 = Color3.fromRGB(0, 0, 0)
+close.BorderSizePixel = 0
+close.Position = UDim2.new(0.745934963, 0, -0.077830188, 0)
+close.Size = UDim2.new(0, 200, 0, 50)
+close.Font = Enum.Font.SourceSans
+close.TextColor3 = Color3.fromRGB(0, 0, 0)
+close.TextSize = 14.000
+
+checkcframe.Name = "checkcframe"
+checkcframe.Parent = Framemain
+checkcframe.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
+checkcframe.BorderColor3 = Color3.fromRGB(0, 0, 0)
+checkcframe.BorderSizePixel = 0
+checkcframe.Position = UDim2.new(0.024390243, 0, 0.238207549, 0)
+checkcframe.Size = UDim2.new(0, 200, 0, 50)
+checkcframe.Font = Enum.Font.SourceSans
+checkcframe.Text = "Check CFrame"
+checkcframe.TextColor3 = Color3.fromRGB(0, 0, 0)
+checkcframe.TextSize = 36.000
+
+freeboros.Name = "freeboros"
+freeboros.Parent = Framemain
+freeboros.BackgroundColor3 = Color3.fromRGB(255, 47, 193)
+freeboros.BorderColor3 = Color3.fromRGB(0, 0, 0)
+freeboros.BorderSizePixel = 0
+freeboros.Position = UDim2.new(0.040650405, 0, 0.441037744, 0)
+freeboros.Size = UDim2.new(0, 200, 0, 50)
+freeboros.Font = Enum.Font.SourceSans
+freeboros.Text = "Free Boros ARX"
+freeboros.TextColor3 = Color3.fromRGB(0, 0, 0)
+freeboros.TextSize = 36.000
+
+legitask.Name = "legitask"
+legitask.Parent = freeboros
+legitask.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+legitask.BorderColor3 = Color3.fromRGB(0, 0, 0)
+legitask.BorderSizePixel = 0
+legitask.Position = UDim2.new(2.55999994, 0, -0.579999983, 0)
+legitask.Size = UDim2.new(0, 216, 0, 93)
+legitask.Visible = false
+
+yea.Name = "yea"
+yea.Parent = legitask
+yea.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+yea.BorderColor3 = Color3.fromRGB(0, 0, 0)
+yea.BorderSizePixel = 0
+yea.Position = UDim2.new(0.0614035092, 0, 0.860000014, 0)
+yea.Size = UDim2.new(0, 92, 0, 50)
+yea.Font = Enum.Font.SourceSans
+yea.Text = "yes"
+yea.TextColor3 = Color3.fromRGB(0, 0, 0)
+yea.TextSize = 14.000
+
+TextLabel.Parent = legitask
+TextLabel.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel.BackgroundTransparency = 1.000
+TextLabel.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel.BorderSizePixel = 0
+TextLabel.Position = UDim2.new(0.116959184, 0, 0.0645161271, 0)
+TextLabel.Size = UDim2.new(0, 150, 0, 73)
+TextLabel.Font = Enum.Font.SourceSans
+TextLabel.Text = "are you sure bro? u looks like a greedy"
+TextLabel.TextColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel.TextScaled = true
+TextLabel.TextSize = 36.000
+TextLabel.TextWrapped = true
+
+nah.Name = "nah"
+nah.Parent = legitask
+nah.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+nah.BorderColor3 = Color3.fromRGB(0, 0, 0)
+nah.BorderSizePixel = 0
+nah.Position = UDim2.new(0.533625841, 0, 0.860000134, 0)
+nah.Size = UDim2.new(0, 92, 0, 50)
+nah.Font = Enum.Font.SourceSans
+nah.Text = "no"
+nah.TextColor3 = Color3.fromRGB(0, 0, 0)
+nah.TextSize = 14.000
+
+ImageLabel.Parent = legitask
+ImageLabel.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+ImageLabel.BorderColor3 = Color3.fromRGB(0, 0, 0)
+ImageLabel.BorderSizePixel = 0
+ImageLabel.Position = UDim2.new(-4.79629612, 0, -4.12877703, 0)
+ImageLabel.Size = UDim2.new(0, 1450, 0, 803)
+ImageLabel.Visible = false
+ImageLabel.Image = "rbxassetid://84679192528172"
+
+TextLabel_2.Parent = ImageLabel
+TextLabel_2.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel_2.BackgroundTransparency = 1.000
+TextLabel_2.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel_2.BorderSizePixel = 0
+TextLabel_2.Position = UDim2.new(0.174482763, 0, 0.28019926, 0)
+TextLabel_2.Size = UDim2.new(0, 943, 0, 448)
+TextLabel_2.Font = Enum.Font.SourceSans
+TextLabel_2.Text = "kys bro"
+TextLabel_2.TextColor3 = Color3.fromRGB(255, 0, 0)
+TextLabel_2.TextSize = 100.000
+TextLabel_2.TextWrapped = true
+
+trala.Parent = TextLabel_2
+
+Frame.Parent = ScreenGui
+Frame.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Frame.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Frame.BorderSizePixel = 0
+Frame.Position = UDim2.new(0.0937931016, 0, 0.205223873, 0)
+Frame.Size = UDim2.new(0, 100, 0, 100)
+
+open.Name = "open"
+open.Parent = Frame
+open.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
+open.BorderColor3 = Color3.fromRGB(0, 0, 0)
+open.BorderSizePixel = 0
+open.Position = UDim2.new(0.0559350587, 0, 0.242169797, 0)
+open.Size = UDim2.new(0, 87, 0, 50)
+open.Font = Enum.Font.SourceSans
+open.Text = "Open"
+open.TextColor3 = Color3.fromRGB(0, 0, 0)
+open.TextSize = 14.000
+
+-- Scripts:
+
+-- TextButton.LocalScript is disabled.
+local function OTJOF_fake_script() -- TextButton.LocalScript 
+	local script = Instance.new('LocalScript', TextButton)
+
+	local button = script.Parent
+	local player = game.Players.LocalPlayer
+	local character = player.Character or player.CharacterAdded:Wait()
+	local humanoid = character:WaitForChild("Humanoid")
+	local animator = humanoid:FindFirstChildOfClass("Animator")
+	local anim = game.ReplicatedStorage.RunAnim
+	local loadanim = animator:LoadAnimation(anim)
+	
+	button.MouseButton1Click:Connect(function()
+		if loadanim.IsPlaying then
+			loadanim:Stop()
+		else
+			loadanim:Play()
+		end
+	end)
+end
+coroutine.wrap(OTJOF_fake_script)()
+local function EBUX_fake_script() -- close.LocalScript 
+	local script = Instance.new('LocalScript', close)
+
+	local button = script.Parent
+	
+	button.MouseButton1Click:Connect(function()
+		local frame = script.Parent.Parent.Parent.Framemain
+		frame.Visible = false
+	end)
+end
+coroutine.wrap(EBUX_fake_script)()
+local function FREAMO_fake_script() -- checkcframe.LocalScript 
+	local script = Instance.new('LocalScript', checkcframe)
+
+	local location1 = game.Players.LocalPlayer
+	--local character = location1.Character:WaitForChild("HumanoidRootPart").CFrame
+	local button = script.Parent
+	
+	button.MouseButton1Click:Connect(function()
+		local character = location1.Character:WaitForChild("HumanoidRootPart").CFrame
+	
+		local loc = character
+		print(loc)
+	end)
+end
+coroutine.wrap(FREAMO_fake_script)()
+local function ZICWMU_fake_script() -- freeboros.LocalScript 
+	local script = Instance.new('LocalScript', freeboros)
+
+	local button = script.Parent
+	button.MouseButton1Click:Connect(function()
+		local popup = script.Parent.legitask
+		popup.Visible = true
+	end)
+end
+coroutine.wrap(ZICWMU_fake_script)()
+local function LFOQSBH_fake_script() -- yea.LocalScript 
+	local script = Instance.new('LocalScript', yea)
+
+	local button = script.Parent
+	
+	button.MouseButton1Click:Connect(function()
+	local popup = script.Parent.Parent.ImageLabel
+	local tralalero = popup.TextLabel["tralalero-tralala"]
+		local buttontest = script.Parent.Parent.ImageLabel.TextLabel["tralalero-tralala"]
+
+	popup.Visible = true
+	buttontest.Volume = 1000
+	buttontest:Play()
+	while true do
+		local timer = 4.1
+		wait(timer)
+		if tralalero.PlaybackSpeed <= 20 then
+			tralalero.PlaybackSpeed = tralalero.PlaybackSpeed + 0.5
+			
+		
+	end
+	end
+	end)
+end
+coroutine.wrap(LFOQSBH_fake_script)()
+local function EBPFAGK_fake_script() -- open.LocalScript 
+	local script = Instance.new('LocalScript', open)
+
+	local button = script.Parent
+	
+	button.MouseButton1Click:Connect(function()
+		local frame = script.Parent.Parent.Parent.Framemain
+	
+		frame.Visible = true
+	end)
+end
+coroutine.wrap(EBPFAGK_fake_script)()
